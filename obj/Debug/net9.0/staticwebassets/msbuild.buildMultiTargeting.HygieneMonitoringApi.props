@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/HygieneMonitoringApi.props" />
+</Project>

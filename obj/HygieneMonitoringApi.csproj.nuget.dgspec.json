@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "/home/zied/Desktop/Steros-Stage/Qorvo/RTLS_App/steros-indoor-locator/backend/HygieneMonitoringApi/HygieneMonitoringApi.csproj": {}
+    "/home/azizk/Projects/MQTT-Server-Connection-With-DWM1001-modules/HygieneMonitoringApi.csproj": {}
   },
   "projects": {
-    "/home/zied/Desktop/Steros-Stage/Qorvo/RTLS_App/steros-indoor-locator/backend/HygieneMonitoringApi/HygieneMonitoringApi.csproj": {
+    "/home/azizk/Projects/MQTT-Server-Connection-With-DWM1001-modules/HygieneMonitoringApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/zied/Desktop/Steros-Stage/Qorvo/RTLS_App/steros-indoor-locator/backend/HygieneMonitoringApi/HygieneMonitoringApi.csproj",
+        "projectUniqueName": "/home/azizk/Projects/MQTT-Server-Connection-With-DWM1001-modules/HygieneMonitoringApi.csproj",
         "projectName": "HygieneMonitoringApi",
-        "projectPath": "/home/zied/Desktop/Steros-Stage/Qorvo/RTLS_App/steros-indoor-locator/backend/HygieneMonitoringApi/HygieneMonitoringApi.csproj",
-        "packagesPath": "/home/zied/.nuget/packages/",
-        "outputPath": "/home/zied/Desktop/Steros-Stage/Qorvo/RTLS_App/steros-indoor-locator/backend/HygieneMonitoringApi/obj/",
+        "projectPath": "/home/azizk/Projects/MQTT-Server-Connection-With-DWM1001-modules/HygieneMonitoringApi.csproj",
+        "packagesPath": "/home/azizk/.nuget/packages/",
+        "outputPath": "/home/azizk/Projects/MQTT-Server-Connection-With-DWM1001-modules/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/zied/.nuget/NuGet/NuGet.Config"
+          "/home/azizk/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
-          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -39,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net9.0": {
@@ -97,6 +96,20 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.linux-x64",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -105,7 +118,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.108/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.111/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

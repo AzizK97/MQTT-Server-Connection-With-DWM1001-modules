@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HygieneMonitoringApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a7ce87968b3a443e69001dd3c2d7844792637aa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52664fb27d6f97b4d94fde850daf5c97db847c82")]
 [assembly: System.Reflection.AssemblyProductAttribute("HygieneMonitoringApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HygieneMonitoringApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
